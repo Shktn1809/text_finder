@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Finder</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geom:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">
+            <span class="logo-icon">⌕</span>
+            TEXT FINDER
+        </div>
+        <div class="header-label">TEXT TOOL</div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>FIND WHAT MATTERS</h1>
+            <p>Знаходь потрібні речення серед великого обсягу тексту</p>
+        </section>
+
+        <section class="search-card">
+
+            <div class="form-group">
+                <h2>Ваш текст</h2>
+                <textarea id="textInput" rows="10"
+                    placeholder="Вставте або напишіть текст для пошуку"></textarea>
+            </div>
+
+            <div class="form-group">
+                <h2>Фрагмент для пошуку</h2>
+                <input type="text" id="searchInput"
+                    placeholder="Вкажіть слово або фразу">
+            </div>
+
+            <button id="searchButton">
+                <span>⌕</span> Знайти
+            </button>
+
+        </section>
+
+        <section class="results-section">
+            <h2>Результат пошуку</h2>
+
+            <div id="result" class="result-box">
+                <div class="empty-result">
+                    <span>⌕</span>
+                    <p>Результати з'являться тут</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-line">
+            <span></span>
+            <p>SMART TEXT SEARCH</p>
+            <span></span>
+        </div>
+
+        <div class="copyright">
+            © 2026 Text Finder. Developed by Kateryna Shkuro.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
